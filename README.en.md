@@ -59,8 +59,8 @@
       <a href="https://codecat.fun/register?aff=CODEXXGH"><img src="docs/sponsors/codecat.png" width="44" height="44" align="middle" alt="" />&nbsp; <strong>Codecat AI</strong></a>
     </td>
     <td valign="middle">
-      Thanks to <strong>Codecat AI</strong> for sponsoring Codex-X! One-stop API platform for GPT, Claude, Gemini, DeepSeek, and more. Easy setup via enterprise-grade routes—full-strength models, fewer retries. Pay-as-you-go, no charges on failed requests, balance never expires. ¥3 signup bonus (+¥3 in group), up to 91% off ChatGPT API usage, 5% bonus on ¥20+.
-      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">Get started with Codecat</a>
+      Thanks to <strong>Codecat AI</strong> for sponsoring Codex-X! Built for AI coding. Save up to 91% on ChatGPT / Codex. Supports Claude, Gemini, DeepSeek, and more. Works with Codex, Claude Code, and OpenCode. No Plus subscription or international credit card required. Pay as you go. No charges for failed requests. ¥3 signup bonus, ¥3 community bonus, and 5% extra on top-ups.
+      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">Try Codecat for Free</a>
     </td>
   </tr>
 </table>

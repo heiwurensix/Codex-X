@@ -59,8 +59,8 @@
       <a href="https://codecat.fun/register?aff=CODEXXGH"><img src="docs/sponsors/codecat.png" width="44" height="44" align="middle" alt="" />&nbsp; <strong>Codecat AI</strong></a>
     </td>
     <td valign="middle">
-      感谢 <strong>Codecat AI</strong> 赞助 Codex-X！一站式多模型 API 平台，支持 GPT、Claude、Gemini、DeepSeek、Grok 等主流模型，覆盖对话、写作、编程、Agent 与生图场景。轻松接入，企业级专线，满血不降智，省时少返工。国内直连，无需 Plus 订阅，按量计费、失败不扣费，余额不过期。注册领 ¥3，进群再领 ¥3，ChatGPT 低至 0.9 折，满 ¥20 赠 5%。
-      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">前往 Codecat 领取体验金</a>
+      感谢 <strong>Codecat AI</strong> 赞助 Codex-X！专为 AI 编程打造的多模型 API 平台，ChatGPT / Codex 低至 0.9 折，支持 Claude、Gemini、DeepSeek、Grok 等主流模型。一键轻松接入 Codex、Claude Code、OpenCode。国内直连，无需 Plus 订阅及外币信用卡。企业级专线，满血不降智，按量计费、失败不扣费、余额不过期。注册领 ¥3，进群再领 ¥3，充值加赠 5%。
+      <br /><a href="https://codecat.fun/register?aff=CODEXXGH">前往 Codecat 免费试用</a>
     </td>
   </tr>
 </table>
